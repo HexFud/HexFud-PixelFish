@@ -1,6 +1,6 @@
 ﻿Item,MPN,Manufacturer / supplier,Description,Package,Quantity,Unit price (USD),Line total (USD),LCSC #,Product link,Notes
 SK6812MINI-E,SK6812MINI-E,OPSCO Optoelectronics,"SMD LED Addressable, Specialty RoHS",SMD,10,0.0812,0.81,C5149201,https://www.lcsc.com/product-detail/C5149201.html,LCSC order qty 10; MOQ 5; multiple 5; SPQ 2000; stock reported 124490; Exact Matches
-TL3342F160QG,TL3342F160QG,E-Switch,Tactile Switch SPST 160gf 1.54mm Gull Wing 5.2mm x 5.2mm Surface Mount,-,2,1.3711,2.74,C2886898,,LCSC order qty 2; MOQ 1; multiple 1; SPQ 4000; stock reported 62; Exact Matches
+TL3342F160QG,TL3342F160QG,E-Switch,Tactile Switch SPST 160gf 1.54mm Gull Wing 5.2mm x 5.2mm Surface Mount,-,1,8.68,8.68,C2886898,,"Latest user cart shows line total $8.68; displayed unit price ""868.68"" appears malformed, so unit price is recorded as $8.68."
 LIS2DW12TR,LIS2DW12TR,ST,LGA-12(2x2) Accelerometers RoHS,LGA-12(2x2),1,0.913,0.91,C189624,https://www.lcsc.com/product-detail/C189624.html,LCSC order qty 1; MOQ 1; multiple 1; SPQ 10000; stock reported 20281; Exact Matches
 MAX98357AETE+T,MAX98357AETE+T,MAXIM,2.4mA 2.5V~5.5V 3.2Wx1@4Ω Class D TQFN-16-EP(3x3) Audio Amplifiers RoHS,TQFN-16-EP(3x3),1,1.2575,1.26,C910544,https://www.lcsc.com/product-detail/C910544.html,LCSC order qty 1; MOQ 1; multiple 1; SPQ 2500; stock reported 15930; Exact Matches
 MAX17048G+T10,MAX17048G+T10,MAXIM,I2C Lithium Battery DFN-8-EP(2x2) Battery Management RoHS,DFN-8-EP(2x2),1,1.9418,1.94,C2682616,https://www.lcsc.com/product-detail/C2682616.html,LCSC order qty 1; MOQ 1; multiple 1; SPQ 10000; stock reported 39542; Exact Matches
@@ -30,6 +30,10 @@ EXT-PCB,Custom PCB fabrication,Custom fabrication,"Fabricated PCB, one board",,1
 Digital Display,Display module,AliExpress,Digital display module,,1,3.37,3.37,,https://it.aliexpress.com/item/1005010500614651.html,
 Plexiglass Cube,Plexiglass Cube,AliExpress,Plexiglass cube/enclosure,,1,3.42,3.42,,https://it.aliexpress.com/item/1005003693408441.html,
 PCB stencil,PCB stencil,Custom fabrication,PCB stencil,,1,10,10,,,
-Hot plate,Hot plate,AliExpress,Hot plate necessary to solder the CPU,,1,37.75,37.75,,https://it.aliexpress.com/item/1005012797393368.html,Tool
+Hot plate,Hot plate,AliExpress,Hot plate necessary to solder the CPU,,1,49.08,49.08,,https://it.aliexpress.com/item/1005012797393368.html,Price updated from latest user-provided cart.
 Shipping and taxes,Shipping and taxes estimate,Shipping / tax,Shipping and taxes,,,,80,,,Assumed USD; confirm at checkout
-TOTAL,,,,,,,211.98,,,
+14500 3.7V 500mAh Rechargeable Li-ion Battery,14500 3.7V 500mAh Rechargeable Li-ion Battery,AliExpress,14500 3.7V 500mAh rechargeable Li-ion battery,14500 cylindrical cell,1,10.12,10.12,,,Price updated from latest user-provided cart; verify integrated protection and charge-current rating before use.
+Plastic Composite Membrane 80,Plastic Composite Membrane 80,AliExpress,Plastic Composite Membrane 80,,1,1.45,1.45,,,Price updated from latest user-provided cart; intended use/specification not provided.
+Neodymium Magnet,Neodymium Magnet,AliExpress,Neodymium magnet,,1,4.21,4.21,,,Price updated from latest user-provided cart; size/grade not specified.
+Screw Nut Kit 304,Screw Nut Kit 304,AliExpress,Stainless-steel 304 screw and nut kit,,1,9.30,9.30,,,Price updated from latest user-provided cart; screw sizes not specified.
+TOTAL,,,,,,,254.33,,,
